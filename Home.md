@@ -47,6 +47,10 @@ This is an attempt to create an application that will act like a regular tail bu
 <td>Display Debug messages, currently this is just displaying on the query when running the tail.</td>
 </tr>
 <tr>
+<td>log=LOGNAME</td>
+<td>Name of the file that you want to dump the data in, and the extension to that file</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 </tr>
